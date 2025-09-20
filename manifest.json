@@ -1,0 +1,19 @@
+{
+  "name": "Pin Tab Shortcut",
+  "version": "1.0",
+  "manifest_version": 3,
+  "description": "Pin/unpin the current tab with a keyboard shortcut",
+  "permissions": ["tabs"],
+  "commands": {
+    "toggle-pin": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Toggle pin on the current tab"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
+
